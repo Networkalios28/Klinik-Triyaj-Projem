@@ -1,5 +1,14 @@
 # Acil Servis Klinik Karar Destek ve Ön Triyaj Portalı
 
+## Geliştirme Notu
+
+Projenin mimarisi, Streamlit arayüzü, `st.session_state` oturum akışı ve hekim onay/revize süreci (`app.py`), kural motoru (`rules.py`), protokol arama algoritması (`knowledge_base.py`) ve Gemini API entegrasyonu (`agent.py`) tarafımdan geliştirilmiştir.
+
+Geliştirme sürecinde yalnızca şu destekleyici kısımlarda yapay zekâ mentorluğundan yararlanılmıştır:
+- 31952 sayılı Resmî Gazete Tebliği'ne dayalı 17 klinik protokol metninin yapılandırılması (`knowledge_base.py`),
+- Hata ayıklama rehberliği ve "Açıklama" sekmesi metin düzenlemesi,
+- GitHub paketleme dosyalarının (`README.md`, `requirements.txt`, `.gitignore`, `.env.example`) ve ortam değişkeniyle API anahtarı gizleme yapısının hazırlanması.
+
 Acil servislere başvuran hastaların demografik bilgilerini, yaşamsal (vital) bulgularını ve serbest metin şikâyetlerini hibrit bir **Kural Motoru + Klinik Protokol Tabanı (RAG) + Yapılandırılmış Ön Analiz** mimarisiyle değerlendiren ve tüm kararları sorumlu hekimin onayına sunan Streamlit tabanlı Klinik Karar Destek Sistemi prototipidir.
 
 > **Önemli Uyarı:** Bu yazılım yalnızca akademik/eğitim amaçlı bir **klinik karar destek prototipidir**. Kesin tıbbi tanı koymaz ve hekim kararının yerine geçmez. Geliştirme ve test süreçlerinde gerçek hasta verisi kullanılmamaktadır.
