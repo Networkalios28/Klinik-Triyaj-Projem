@@ -1,0 +1,64 @@
+{
+  "Yalnız Kurallar (Vital + Travma)": {
+    "toplam": 50,
+    "uyum_sayisi": 32,
+    "uyum_yuzde": 64.0,
+    "eksik_sayisi": 18,
+    "eksik_yuzde": 36.0,
+    "asiri_sayisi": 0,
+    "asiri_yuzde": 0.0,
+    "kirmizi_kacan": 8,
+    "kirmizi_toplam": 16,
+    "hatalar": [
+      "V01 (Eksik: Kırmızı -> Sarı)",
+      "V02 (Eksik: Kırmızı -> Yeşil)",
+      "V03 (Eksik: Kırmızı -> Yeşil)",
+      "V05 (Eksik: Kırmızı -> Yeşil)",
+      "V07 (Eksik: Kırmızı -> Sarı)",
+      "V12 (Eksik: Kırmızı -> Yeşil)",
+      "V13 (Eksik: Kırmızı -> Sarı)",
+      "V16 (Eksik: Sarı -> Yeşil)",
+      "V17 (Eksik: Sarı -> Yeşil)",
+      "V19 (Eksik: Sarı -> Yeşil)",
+      "V20 (Eksik: Sarı -> Yeşil)",
+      "V22 (Eksik: Sarı -> Yeşil)",
+      "V24 (Eksik: Sarı -> Yeşil)",
+      "V26 (Eksik: Sarı -> Yeşil)",
+      "V28 (Eksik: Sarı -> Yeşil)",
+      "V30 (Eksik: Sarı -> Yeşil)",
+      "V46 (Eksik: Kırmızı -> Sarı)",
+      "V47 (Eksik: Sarı -> Yeşil)"
+    ]
+  },
+  "Çevrimdışı Yedek (Kurallar + Protokol)": {
+    "toplam": 50,
+    "uyum_sayisi": 46,
+    "uyum_yuzde": 92.0,
+    "eksik_sayisi": 1,
+    "eksik_yuzde": 2.0,
+    "asiri_sayisi": 3,
+    "asiri_yuzde": 6.0,
+    "kirmizi_kacan": 1,
+    "kirmizi_toplam": 16,
+    "hatalar": [
+      "V46 (Eksik: Kırmızı -> Sarı)",
+      "V48 (Aşırı: Yeşil -> Sarı)",
+      "V49 (Aşırı: Yeşil -> Sarı)",
+      "V50 (Aşırı: Yeşil -> Sarı)"
+    ]
+  },
+  "Tam Hibrit (Kurallar + Protokol + Gemini)": {
+    "toplam": 50,
+    "uyum_sayisi": 49,
+    "uyum_yuzde": 98.0,
+    "eksik_sayisi": 1,
+    "eksik_yuzde": 2.0,
+    "asiri_sayisi": 0,
+    "asiri_yuzde": 0.0,
+    "kirmizi_kacan": 0,
+    "kirmizi_toplam": 16,
+    "hatalar": [
+      "V30 (Eksik: Sarı -> Yeşil)"
+    ]
+  }
+}

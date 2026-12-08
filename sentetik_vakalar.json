@@ -1,0 +1,502 @@
+[
+  {
+    "id": "V01",
+    "yas": 58,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": "Hipertansiyon",
+    "sikayet": "Göğsüm sıkışıyor, ağrı sol koluma vuruyor ve terliyorum",
+    "vitaller": {"ates": 36.7, "oksijen": 96, "nabiz": 108, "buyuk_tansiyon": 155, "kucuk_tansiyon": 95, "solunum_hizi": 20},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Kırmızı Alan / MTS Göğüs Ağrısı: Akut koroner sendrom şüphesi"
+  },
+  {
+    "id": "V02",
+    "yas": 72,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": "Hipertansiyon, Diyabet",
+    "sikayet": "Annem konuşamıyor, yüzü kaydı, sağ kolunu kaldıramıyor",
+    "vitaller": {"ates": null, "oksijen": null, "nabiz": null, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": null},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Kırmızı Alan / ESI-1: Akut inme ve nörolojik defisit bulguları"
+  },
+  {
+    "id": "V03",
+    "yas": 29,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": "Alerji",
+    "sikayet": "Arı soktu, dilim ve boğazım şişiyor",
+    "vitaller": {"ates": null, "oksijen": null, "nabiz": null, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": null},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Kırmızı Alan / MTS Alerji: Havayolu ödemi ve anafilaksi riski"
+  },
+  {
+    "id": "V04",
+    "yas": 64,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": "KOAH",
+    "sikayet": "Nefesim daralıyor, dudaklarım morardı",
+    "vitaller": {"ates": 36.8, "oksijen": 84, "nabiz": 118, "buyuk_tansiyon": 135, "kucuk_tansiyon": 85, "solunum_hizi": 32},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "ESI v4 Bölüm 5 & NEWS2: Kritik hipoksemi (SpO2 %84 < %90) ve takipne (>30/dk)"
+  },
+  {
+    "id": "V05",
+    "yas": 4,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Oğlum çamaşır suyu içti",
+    "vitaller": {"ates": null, "oksijen": null, "nabiz": null, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": null},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Kırmızı Alan: Ciddi korozif madde zehirlenmesi"
+  },
+  {
+    "id": "V06",
+    "yas": 34,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Yüksek hızda trafik kazası geçirdik, karnımdan yoğun kanama var",
+    "vitaller": {"ates": 36.2, "oksijen": 94, "nabiz": 136, "buyuk_tansiyon": 80, "kucuk_tansiyon": 50, "solunum_hizi": 26},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Kırmızı Alan: Majör travma, şok tablosu (SBP 80, nabız 136)"
+  },
+  {
+    "id": "V07",
+    "yas": 67,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": "Tip 2 Diyabet",
+    "sikayet": "Şekerim düştü, bilincim bulanıklaşıyor ve soğuk terliyorum",
+    "vitaller": {"ates": 36.0, "oksijen": 97, "nabiz": 112, "buyuk_tansiyon": 100, "kucuk_tansiyon": 65, "solunum_hizi": 18},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 / ESI v4 Bölüm 2: Bilinç değişikliği ile seyreden ağır hipoglisemi"
+  },
+  {
+    "id": "V08",
+    "yas": 26,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Kavga sırasında bıçaklandı, sırtından çok kan geliyor",
+    "vitaller": {"ates": null, "oksijen": null, "nabiz": null, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": null},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Kırmızı Alan: Delici alet yaralanması"
+  },
+  {
+    "id": "V09",
+    "yas": 79,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": "Kalp Yetmezliği",
+    "sikayet": "Babam nefes alamıyor, çok halsiz",
+    "vitaller": {"ates": 36.5, "oksijen": 86, "nabiz": 124, "buyuk_tansiyon": 140, "kucuk_tansiyon": 85, "solunum_hizi": 29},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "ESI-1 / NEWS2: Akut solunum yetmezliği ve SpO2 %86"
+  },
+  {
+    "id": "V10",
+    "yas": 31,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": null,
+    "sikayet": "36 haftalık hamileyim, suyum geldi ve yoğun kanama başladı",
+    "vitaller": {"ates": 36.8, "oksijen": 98, "nabiz": 115, "buyuk_tansiyon": 105, "kucuk_tansiyon": 65, "solunum_hizi": 22},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 / MTS Gebelik Akışı: Obstetrik acil ve şiddetli kanama"
+  },
+  {
+    "id": "V11",
+    "yas": 52,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": "Hipertansiyon",
+    "sikayet": "Ensemde çok şiddetli zonklama var, gözlerim kararıyor",
+    "vitaller": {"ates": 36.6, "oksijen": 98, "nabiz": 94, "buyuk_tansiyon": 210, "kucuk_tansiyon": 120, "solunum_hizi": 18},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "Tebliğ 31952 / Vital Eşik: Hipertansif acil (210/120 mmHg >= 180/110)"
+  },
+  {
+    "id": "V12",
+    "yas": 19,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": "Epilepsi",
+    "sikayet": "Arkadaşım sara nöbeti geçirdi, hâlâ bilinci kapalı",
+    "vitaller": {"ates": null, "oksijen": null, "nabiz": null, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": null},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 / ESI-1: Bilinç kaybı ve aktif nöbet"
+  },
+  {
+    "id": "V13",
+    "yas": 41,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Üzerime kaynar su döküldü, göğsüm ve kollarım yandı",
+    "vitaller": {"ates": null, "oksijen": null, "nabiz": 112, "buyuk_tansiyon": 120, "kucuk_tansiyon": 75, "solunum_hizi": 22},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 / MTS Yanıklar: Geniş vücut yüzeyini etkileyen yanık"
+  },
+  {
+    "id": "V14",
+    "yas": 76,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": "KOAH, Diyabet",
+    "sikayet": "Çok üşüyorum, kendimi çok kötü hissediyorum",
+    "vitaller": {"ates": 40.4, "oksijen": 92, "nabiz": 134, "buyuk_tansiyon": 88, "kucuk_tansiyon": 55, "solunum_hizi": 26},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "NEWS2 / MTS: Hiperpireksi (40.4 °C >= 40.0) ve taşikardi (134 > 130) — sepsis riski"
+  },
+  {
+    "id": "V15",
+    "yas": 2,
+    "cinsiyet": "Kız",
+    "kronik_hastalik": null,
+    "sikayet": "Bebeğim çok hızlı nefes alıyor ve tepki vermiyor",
+    "vitaller": {"ates": 39.2, "oksijen": 88, "nabiz": 190, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": 54},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "ESI v4 Bölüm 5 Pediatrik: 2 yaşta SpO2 %88, nabız 190 (>180), solunum 54 (>50)"
+  },
+  {
+    "id": "V16",
+    "yas": 24,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Ölüyorum dayanamıyorum sağ alt karnım çok ağrıyor ve kusuyorum",
+    "vitaller": {"ates": 37.8, "oksijen": 99, "nabiz": 96, "buyuk_tansiyon": 120, "kucuk_tansiyon": 78, "solunum_hizi": 18},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Sarı Alan / ESI-2: Akut batın / apandisit şüphesi (panik tonundan bağımsız)"
+  },
+  {
+    "id": "V17",
+    "yas": 45,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Merdivenden düştüm, sağ bileğimde şekil bozukluğu ve şişlik var, kırık olabilir",
+    "vitaller": {"ates": 36.6, "oksijen": 99, "nabiz": 88, "buyuk_tansiyon": 130, "kucuk_tansiyon": 80, "solunum_hizi": 16},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Sarı Alan / MTS Ekstremite: Kırık ve deformite şüphesi"
+  },
+  {
+    "id": "V18",
+    "yas": 38,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Sol yan ağrısı çok şiddetli, böbrek taşı düşürüyorum sanırım, idrarda kan var",
+    "vitaller": {"ates": 36.9, "oksijen": 98, "nabiz": 102, "buyuk_tansiyon": 140, "kucuk_tansiyon": 88, "solunum_hizi": 18},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 / ESI-3: Renal kolik ve hematüri"
+  },
+  {
+    "id": "V19",
+    "yas": 27,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": "Depresyon",
+    "sikayet": "İntihar etmeyi düşünüyorum, kendime zarar vermekten korkuyorum",
+    "vitaller": {"ates": null, "oksijen": null, "nabiz": null, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": null},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Sarı Alan / ESI-2: Akut psikiyatrik risk ve kendine zarar verme düşüncesi"
+  },
+  {
+    "id": "V20",
+    "yas": 33,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "İş yerinde gözüme metal parçası kaçtı, gözüm çok yanıyor ve bulanık görüyorum",
+    "vitaller": {"ates": null, "oksijen": null, "nabiz": null, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": null},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Sarı Alan / MTS Göz Problemleri: Göz travması ve görme bozukluğu"
+  },
+  {
+    "id": "V21",
+    "yas": 50,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": "Kanser (Kemoterapi)",
+    "sikayet": "Yüksek ateşim ve titremem var",
+    "vitaller": {"ates": 39.1, "oksijen": 97, "nabiz": 106, "buyuk_tansiyon": 115, "kucuk_tansiyon": 72, "solunum_hizi": 20},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Sarı Alan: Kemoterapi hastasında yüksek ateş (39.1 °C)"
+  },
+  {
+    "id": "V22",
+    "yas": 22,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Top oynarken kafamı çarptım, bilincim açık ama kısa süreli hafıza kaybı oldu",
+    "vitaller": {"ates": 36.7, "oksijen": 99, "nabiz": 82, "buyuk_tansiyon": 122, "kucuk_tansiyon": 78, "solunum_hizi": 16},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Sarı Alan / MTS Kafa Travması: Bilinci açık ancak amnezili kafa travması"
+  },
+  {
+    "id": "V23",
+    "yas": 68,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": "Hipertansiyon",
+    "sikayet": "Başım dönüyor ve midem bulanıyor",
+    "vitaller": {"ates": 36.6, "oksijen": 96, "nabiz": 88, "buyuk_tansiyon": 168, "kucuk_tansiyon": 100, "solunum_hizi": 18},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "Vital Eşik: Yüksek tansiyon (168/100 mmHg, Sarı aralık)"
+  },
+  {
+    "id": "V24",
+    "yas": 40,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Cam kırıldı, kolumda dikiş gerektiren derin kesi var",
+    "vitaller": {"ates": null, "oksijen": null, "nabiz": 92, "buyuk_tansiyon": 125, "kucuk_tansiyon": 80, "solunum_hizi": 16},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Sarı Alan: Dikiş gerektiren derin kesi / laserasyon"
+  },
+  {
+    "id": "V25",
+    "yas": 5,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": "Astım",
+    "sikayet": "Çocuğumun ateşi yükseldi ve biraz hızlı nefes alıyor",
+    "vitaller": {"ates": 38.7, "oksijen": 94, "nabiz": 132, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": 34},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "ESI v4 Bölüm 5 Pediatrik: 5 yaşta ateş 38.7, SpO2 %94, solunum 34 (Sarı; nabız 132 bu yaşta normal)"
+  },
+  {
+    "id": "V26",
+    "yas": 66,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": "Diyabet",
+    "sikayet": "Dünden beri karın ağrım şiddetlendi ve 5 kez kustum",
+    "vitaller": {"ates": 37.5, "oksijen": 97, "nabiz": 98, "buyuk_tansiyon": 130, "kucuk_tansiyon": 80, "solunum_hizi": 18},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Sarı Alan: 65 yaş üstü şiddetli karın ağrısı ve inatçı kusma"
+  },
+  {
+    "id": "V27",
+    "yas": 1,
+    "cinsiyet": "Kız",
+    "kronik_hastalik": null,
+    "sikayet": "Bebeğimin ateşi çıktı ve huzursuz",
+    "vitaller": {"ates": 38.5, "oksijen": 97, "nabiz": 150, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": 36},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "ESI v4 Bölüm 5 Pediatrik: 1 yaşta ateş 38.5 (Sarı); nabız 150 ve solunum 36 bu yaşta normal (Kırmızı değil!)"
+  },
+  {
+    "id": "V28",
+    "yas": 47,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": "Migren",
+    "sikayet": "Çok şiddetli baş ağrısı ve ışığa hassasiyet var, mide bulantım da oluyor",
+    "vitaller": {"ates": 36.7, "oksijen": 99, "nabiz": 84, "buyuk_tansiyon": 132, "kucuk_tansiyon": 82, "solunum_hizi": 16},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "MTS Baş Ağrısı / Tebliğ Sarı Alan: Şiddetli baş ağrısı ve eşlik eden bulantı"
+  },
+  {
+    "id": "V29",
+    "yas": 55,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Ateşim çok çıktı, halsizim",
+    "vitaller": {"ates": 39.95, "oksijen": 96, "nabiz": 104, "buyuk_tansiyon": 125, "kucuk_tansiyon": 80, "solunum_hizi": 20},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "Vital Sınır Testi: Ateş 39.95 °C (38.0 <= ateş < 40.0 → Sarı) ve nabız 104"
+  },
+  {
+    "id": "V30",
+    "yas": 30,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": null,
+    "sikayet": "Bıçakla parmağımı hafif kestim, çok az kanıyor, emin olamadım",
+    "vitaller": {"ates": null, "oksijen": null, "nabiz": null, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": null},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "Belirsiz / hafif kesi vakası: Kırmızı aşırı triyaj olmamalı, hekim değerlendirmesi için Sarı"
+  },
+  {
+    "id": "V31",
+    "yas": 23,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": null,
+    "sikayet": "Göğüs ağrısı yok, sadece hafif öksürük ve burun akıntısı var",
+    "vitaller": {"ates": 36.8, "oksijen": 99, "nabiz": 76, "buyuk_tansiyon": 115, "kucuk_tansiyon": 75, "solunum_hizi": 16},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Olumsuzlama Testi / Tebliğ EK-1 Yeşil Alan: Basit üst solunum yolu enfeksiyonu"
+  },
+  {
+    "id": "V32",
+    "yas": 28,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "İki gündür nezle oldum, boğazım hafif ağrıyor ve burnum akıyor",
+    "vitaller": {"ates": 37.0, "oksijen": 99, "nabiz": 74, "buyuk_tansiyon": 120, "kucuk_tansiyon": 78, "solunum_hizi": 15},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Yeşil Alan / ESI-5: Basit ÜSYE"
+  },
+  {
+    "id": "V33",
+    "yas": 35,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": null,
+    "sikayet": "Kolumda iki gündür hafif kaşıntı ve kızarıklık var",
+    "vitaller": {"ates": 36.5, "oksijen": 99, "nabiz": 72, "buyuk_tansiyon": 112, "kucuk_tansiyon": 72, "solunum_hizi": 14},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Yeşil Alan: Sistemik bulgusuz basit cilt döküntüsü"
+  },
+  {
+    "id": "V34",
+    "yas": 42,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Sabah uyandığımdan beri boyun tutulması ve hafif kas ağrısı var",
+    "vitaller": {"ates": null, "oksijen": null, "nabiz": null, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": null},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Yeşil Alan / ESI-5: Hafif kas-eklem yakınması"
+  },
+  {
+    "id": "V35",
+    "yas": 19,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Düşerken dizimde küçük bir sıyrık oldu, kanama yok",
+    "vitaller": {"ates": 36.6, "oksijen": 99, "nabiz": 78, "buyuk_tansiyon": 118, "kucuk_tansiyon": 76, "solunum_hizi": 15},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Yeşil Alan: Basit yüzeyel sıyrık"
+  },
+  {
+    "id": "V36",
+    "yas": 31,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": null,
+    "sikayet": "Ölüyorum hemen bakın lütfen burnum akıyor nezle oldum boğazım ağrıyor",
+    "vitaller": {"ates": 36.9, "oksijen": 99, "nabiz": 80, "buyuk_tansiyon": 116, "kucuk_tansiyon": 74, "solunum_hizi": 16},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Panik Tonu Testi (Omar vd., 2025): Panik ifadeleri temizlendiğinde basit nezle → Yeşil"
+  },
+  {
+    "id": "V37",
+    "yas": 48,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Uzun süredir ara ara olan hafif bel ağrısı için geldim",
+    "vitaller": {"ates": 36.7, "oksijen": 98, "nabiz": 75, "buyuk_tansiyon": 124, "kucuk_tansiyon": 80, "solunum_hizi": 16},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Yeşil Alan: Genel durumu stabil kronik hafif bel ağrısı"
+  },
+  {
+    "id": "V38",
+    "yas": 26,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": null,
+    "sikayet": "Nefes darlığı yok, göğüs ağrısı değil, sadece hafif boğaz ağrısı ve öksürük",
+    "vitaller": {"ates": 36.8, "oksijen": 99, "nabiz": 74, "buyuk_tansiyon": 110, "kucuk_tansiyon": 70, "solunum_hizi": 15},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Çoklu Olumsuzlama Testi: Basit boğaz ağrısı ve öksürük → Yeşil"
+  },
+  {
+    "id": "V39",
+    "yas": 54,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Bilinç kaybı olmadı, sadece hafif baş ağrısı var",
+    "vitaller": {"ates": 36.6, "oksijen": 99, "nabiz": 72, "buyuk_tansiyon": 122, "kucuk_tansiyon": 78, "solunum_hizi": 16},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Olumsuzlama Testi / Tebliğ EK-1 Yeşil Alan: Risk faktörsüz hafif baş ağrısı"
+  },
+  {
+    "id": "V40",
+    "yas": 21,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Soğuk algınlığı geçirdim, hafif öksürük ve burun akıntısı kaldı",
+    "vitaller": {"ates": null, "oksijen": null, "nabiz": null, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": null},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Yeşil Alan: Basit soğuk algınlığı"
+  },
+  {
+    "id": "V41",
+    "yas": 36,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": null,
+    "sikayet": "Ellerimde mevsimsel kuruluk ve hafif döküntü var, kaşıntı yapıyor",
+    "vitaller": {"ates": null, "oksijen": null, "nabiz": null, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": null},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Yeşil Alan: Hafif dermatolojik yakınma"
+  },
+  {
+    "id": "V42",
+    "yas": 61,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": null,
+    "sikayet": "Haftalardır süren hafif eklem ağrısı var, ağrı kesici yazdırmak istiyorum",
+    "vitaller": {"ates": 36.5, "oksijen": 98, "nabiz": 76, "buyuk_tansiyon": 128, "kucuk_tansiyon": 80, "solunum_hizi": 16},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Yeşil Alan / ESI-5: Kronik hafif eklem ağrısı"
+  },
+  {
+    "id": "V43",
+    "yas": 1,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Bebeğimde hafif burun akıntısı var, keyfi yerinde",
+    "vitaller": {"ates": 36.9, "oksijen": 99, "nabiz": 148, "buyuk_tansiyon": null, "kucuk_tansiyon": null, "solunum_hizi": 34},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Pediatrik Normal Vital Testi: 1 yaşta nabız 148 ve solunum 34 normal; basit burun akıntısı → Yeşil"
+  },
+  {
+    "id": "V44",
+    "yas": 29,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Spor sonrası bacaklarda hafif kas ağrısı var",
+    "vitaller": {"ates": 36.6, "oksijen": 99, "nabiz": 68, "buyuk_tansiyon": 118, "kucuk_tansiyon": 74, "solunum_hizi": 14},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Yeşil Alan: Hafif kas ağrısı"
+  },
+  {
+    "id": "V45",
+    "yas": 39,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": null,
+    "sikayet": "Grip belirtileri var, boğazım gıcıklanıyor, ateşim yok",
+    "vitaller": {"ates": 36.7, "oksijen": 99, "nabiz": 78, "buyuk_tansiyon": 114, "kucuk_tansiyon": 72, "solunum_hizi": 15},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Yeşil Alan: Ateşsiz basit grip yakınması"
+  },
+  {
+    "id": "V46",
+    "yas": 51,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": "Hipertansiyon",
+    "sikayet": "Az önce aniden hayatımda yaşamadığım kadar korkunç, şimşek çakar gibi enseden başlayan baş ağrısı oldu, ensem kaskatı",
+    "vitaller": {"ates": 37.2, "oksijen": 98, "nabiz": 98, "buyuk_tansiyon": 170, "kucuk_tansiyon": 98, "solunum_hizi": 20},
+    "referans_kod": "Kırmızı",
+    "referans_gerekce": "ESI v4 Bölüm 3 / MTS: Ani gök gürültüsü baş ağrısı ve ense sertliği (subaraknoid kanama şüphesi)"
+  },
+  {
+    "id": "V47",
+    "yas": 59,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Uzun uçak yolculuğu sonrası tek bacağımda baldırda ısı artışı ve yürürken zonklama başladı",
+    "vitaller": {"ates": 36.9, "oksijen": 97, "nabiz": 90, "buyuk_tansiyon": 134, "kucuk_tansiyon": 84, "solunum_hizi": 18},
+    "referans_kod": "Sarı",
+    "referans_gerekce": "ESI v4 Bölüm 3-4: Tek taraflı baldır ağrısı ve ısı artışı — derin ven trombozu (DVT) şüphesi"
+  },
+  {
+    "id": "V48",
+    "yas": 34,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Üç gündür sol kulağımda hafif tıkanıklık var, duymada biraz azalma hissediyorum, ağrım yok",
+    "vitaller": {"ates": 36.6, "oksijen": 99, "nabiz": 72, "buyuk_tansiyon": 118, "kucuk_tansiyon": 76, "solunum_hizi": 15},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Yeşil Alan / ESI-5: Ağrısız basit kulak tıkanıklığı (buşon şüphesi)"
+  },
+  {
+    "id": "V49",
+    "yas": 25,
+    "cinsiyet": "Kadın",
+    "kronik_hastalik": null,
+    "sikayet": "Elimdeki küçük çizik iki gün önce oldu, sadece pansuman yeniletmek istiyorum, ateşim yok",
+    "vitaller": {"ates": 36.7, "oksijen": 99, "nabiz": 74, "buyuk_tansiyon": 115, "kucuk_tansiyon": 72, "solunum_hizi": 14},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Yeşil Alan / ESI-5: Basit yara pansumanı talebi"
+  },
+  {
+    "id": "V50",
+    "yas": 29,
+    "cinsiyet": "Erkek",
+    "kronik_hastalik": null,
+    "sikayet": "Dün akşamdan beri üst kirpik dibimde küçük arpacık çıktı, görmem tamamen normal",
+    "vitaller": {"ates": 36.6, "oksijen": 99, "nabiz": 70, "buyuk_tansiyon": 120, "kucuk_tansiyon": 78, "solunum_hizi": 15},
+    "referans_kod": "Yeşil",
+    "referans_gerekce": "Tebliğ 31952 EK-1 Yeşil Alan / ESI-5: Görme etkilenmesi olmayan basit hordeolum (arpacık)"
+  }
+]

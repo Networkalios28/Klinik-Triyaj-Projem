@@ -1,5 +1,7 @@
-# Ortam değişkenleri ve gizli anahtarlar
+# Gizli ortam değişkenleri ve yerel veritabanı
 .env
+triyaj.db
+*.db
 
 # Python önbellek dosyaları
 __pycache__/
