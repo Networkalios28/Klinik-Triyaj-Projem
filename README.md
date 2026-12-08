@@ -1,5 +1,7 @@
 # Acil Servis Klinik Karar Destek ve Ön Triyaj Portalı
 
+**Canlı Demo (Streamlit Cloud):** [https://klinik-triyaj-projem.streamlit.app](https://klinik-triyaj-projem.streamlit.app/)
+
 ## Geliştirme Notu
 
 Bu proje benim tarafımdan tasarlanmış ve temel yazılım bileşenleri sıfırdan geliştirilmiştir. Tarafımdan geliştirilen ana bileşenler:
