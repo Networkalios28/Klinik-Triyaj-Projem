@@ -10,9 +10,6 @@ if os.path.exists(".env"):
                 anahtar, deger = satir.split("=", 1)
                 os.environ.setdefault(anahtar.strip(), deger.strip())
 
-API_KEY = os.getenv("GEMINI_API_KEY", "")
-MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
-
 
 def gizli_deger_al(anahtar, varsayilan=""):
     deger = os.getenv(anahtar, "")
@@ -25,21 +22,25 @@ def gizli_deger_al(anahtar, varsayilan=""):
         return varsayilan
 
 
+API_KEY = gizli_deger_al("GEMINI_API_KEY", "")
+MODEL = gizli_deger_al("GEMINI_MODEL", "gemini-3.5-flash-lite")
+
+
 def sikayet_analiz(temiz_sikayet, yas=None, kronik=None, protokol=None):
     try:
-        aktif_anahtar = API_KEY if API_KEY else gizli_deger_al("GEMINI_API_KEY", "")
-        aktif_model = gizli_deger_al("GEMINI_MODEL", MODEL)
+        if not API_KEY:
+            raise ValueError("API anahtarı yok (çevrimdışı mod)")
         kullanici_metni = f"Yaş: {yas}, Kronik: {kronik}, Şikayet: {temiz_sikayet}"
         if protokol is not None:
             kullanici_metni += f" | Proje Protokolü {protokol['kod']} ({protokol['kaynak']}): {protokol['baslik']} - {protokol['ozet']}"
-        client = genai.Client(api_key=aktif_anahtar)
+        client = genai.Client(api_key=API_KEY)
         yanit = client.interactions.create(
-            model=aktif_model,
+            model=MODEL,
             system_instruction = """
                 Sen bir Acil Servis Klinik Karar Destek ön triyaj motorusun.
                 T.C. Sağlık Bakanlığı renk kodlu triyaj düzenlemesine göre ön değerlendirme yap.
                 Kesin tanı koyma. Yanıtında 'yapay zeka', 'AI' veya 'LLM' gibi ifadeler kullanma.
-                Girdide bir 'Referans Kılavuz' verildiyse değerlendirmeni öncelikle o kılavuz maddesine dayandır ve ön özette kılavuz koduna (örn. SB-31952-S01) atıfta bulun.
+                Girdide bir 'Proje Protokolü' verildiyse değerlendirmeni öncelikle o protokol maddesine dayandır ve ön özette protokol koduna (örn. Proje Protokolü S01) atıfta bulun.
                 Yanıtını SADECE geçerli saf JSON olarak ver; başında/sonunda açıklama veya ``` işareti olmasın!
                 Tam olarak şu 5 anahtarı kullan:
                 {
